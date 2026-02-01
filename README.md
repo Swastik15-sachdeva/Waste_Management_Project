@@ -78,7 +78,3 @@ WasteManagement/
 - matplotlib
 
 ---
-
-## 📌 License
-
-Free to use and modify 😄
